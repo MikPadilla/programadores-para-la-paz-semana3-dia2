@@ -4,3 +4,5 @@ function saludarComunidad(nombreComunidad) {
 }
 
 saludarComunidad("Programadores para la Paz")
+saludarComunidad("Programadores jovenes")
+

@@ -8,5 +8,5 @@ function evaluarPropuestaComunitaria(tieneLenguajeClaro, pideSoloDatosNecesarios
 
 const resultado = evaluarPropuestaComunitaria(true, true)
 
-console.log("Evaluación de propuesta comunitaria:")
+console.log("Evaluación de propuesta de la comunidad:")
 console.log(resultado)
